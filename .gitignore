@@ -1,0 +1,10 @@
+.env
+*.log
+
+potplayer-backup/
+potplayer-captures/
+
+*.tmp
+*.bak
+Thumbs.db
+desktop.ini

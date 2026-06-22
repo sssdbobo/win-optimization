@@ -1,0 +1,119 @@
+﻿[
+    {
+        "Renderer":  0,
+        "Started":  true,
+        "CPU":  2.94,
+        "GPU3D":  12.75,
+        "GPUVideoProcessing":  79.43,
+        "GPUVideoDecode":  0,
+        "Title":  ""
+    },
+    {
+        "Renderer":  1,
+        "Started":  true,
+        "CPU":  1.86,
+        "GPU3D":  0,
+        "GPUVideoProcessing":  0,
+        "GPUVideoDecode":  0,
+        "Title":  "potplayer-dynamic-test.mp4 - PotPlayer"
+    },
+    {
+        "Renderer":  2,
+        "Started":  true,
+        "CPU":  1.89,
+        "GPU3D":  2.18,
+        "GPUVideoProcessing":  0,
+        "GPUVideoDecode":  0,
+        "Title":  "potplayer-dynamic-test.mp4 - PotPlayer"
+    },
+    {
+        "Renderer":  3,
+        "Started":  true,
+        "CPU":  1.56,
+        "GPU3D":  0,
+        "GPUVideoProcessing":  0,
+        "GPUVideoDecode":  0,
+        "Title":  "potplayer-dynamic-test.mp4 - PotPlayer"
+    },
+    {
+        "Renderer":  4,
+        "Started":  true,
+        "CPU":  8.25,
+        "GPU3D":  0,
+        "GPUVideoProcessing":  0,
+        "GPUVideoDecode":  0,
+        "Title":  "potplayer-dynamic-test.mp4 - PotPlayer"
+    },
+    {
+        "Renderer":  5,
+        "Started":  true,
+        "CPU":  4,
+        "GPU3D":  0,
+        "GPUVideoProcessing":  0,
+        "GPUVideoDecode":  0,
+        "Title":  "potplayer-dynamic-test.mp4 - PotPlayer"
+    },
+    {
+        "Renderer":  6,
+        "Started":  true,
+        "CPU":  3.38,
+        "GPU3D":  0,
+        "GPUVideoProcessing":  0,
+        "GPUVideoDecode":  0,
+        "Title":  "potplayer-dynamic-test.mp4 - PotPlayer"
+    },
+    {
+        "Renderer":  7,
+        "Started":  true,
+        "CPU":  1.81,
+        "GPU3D":  9.92,
+        "GPUVideoProcessing":  82.98,
+        "GPUVideoDecode":  0,
+        "Title":  "potplayer-dynamic-test.mp4 - PotPlayer"
+    },
+    {
+        "Renderer":  8,
+        "Started":  true,
+        "CPU":  2.44,
+        "GPU3D":  6.4,
+        "GPUVideoProcessing":  46.08,
+        "GPUVideoDecode":  0,
+        "Title":  "potplayer-dynamic-test.mp4 - PotPlayer"
+    },
+    {
+        "Renderer":  9,
+        "Started":  true,
+        "CPU":  4.33,
+        "GPU3D":  5.07,
+        "GPUVideoProcessing":  22.01,
+        "GPUVideoDecode":  0,
+        "Title":  "potplayer-dynamic-test.mp4 - PotPlayer"
+    },
+    {
+        "Renderer":  10,
+        "Started":  true,
+        "CPU":  3.67,
+        "GPU3D":  12.45,
+        "GPUVideoProcessing":  44.68,
+        "GPUVideoDecode":  0,
+        "Title":  "potplayer-dynamic-test.mp4 - PotPlayer"
+    },
+    {
+        "Renderer":  11,
+        "Started":  true,
+        "CPU":  2.81,
+        "GPU3D":  21.87,
+        "GPUVideoProcessing":  42.28,
+        "GPUVideoDecode":  0,
+        "Title":  "potplayer-dynamic-test.mp4 - PotPlayer"
+    },
+    {
+        "Renderer":  12,
+        "Started":  true,
+        "CPU":  2.36,
+        "GPU3D":  7.09,
+        "GPUVideoProcessing":  0,
+        "GPUVideoDecode":  0,
+        "Title":  "potplayer-dynamic-test.mp4 - PotPlayer"
+    }
+]
